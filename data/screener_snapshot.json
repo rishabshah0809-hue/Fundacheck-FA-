@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-12-01T22:06:17.664558+00:00",
+  "generated_at": "2026-12-01T22:23:34.344821+00:00",
   "market_snapshot_date": "2026-12-01",
   "source": "Screener.in (public company pages)",
   "source_note": "Screener.in public data — not official exchange data, not guaranteed real-time.",
   "unique_companies": 410,
-  "fetched_ok": 404,
-  "fetch_failed": 6,
+  "fetched_ok": 409,
+  "fetch_failed": 1,
   "failed_symbols": [
-    "ICICIPRULI",
-    "VOLTAMP",
-    "ENGINERSIN",
-    "BLACKBUCK",
-    "HEMIPROP",
-    "MMTC"
+    "ICICIPRULI"
   ],
   "sectors": [
     {
@@ -9961,41 +9956,39 @@
       "reference_index": "NIFTY CAPITAL GOODS",
       "is_financial": false,
       "constituent_count": 50,
-      "included_count": 49,
-      "stale_count": 1,
-      "stale_symbols": [
-        "VOLTAMP"
-      ],
+      "included_count": 50,
+      "stale_count": 0,
+      "stale_symbols": [],
       "fundamental_period": "Mar 2026 (annual) + TTM P&L",
       "metrics": {
-        "pe": 41.98,
-        "pb": 8.29,
-        "roe": 19.74,
-        "roce": 18.19,
+        "pe": 41.93,
+        "pb": 8.27,
+        "roe": 19.73,
+        "roce": 18.2,
         "methodology": {
           "pe": {
             "formula": "Σ MarketCap / Σ NetProfit(TTM>0)",
-            "included": 49,
+            "included": 50,
             "excluded": 0,
             "exclusions": {}
           },
           "pb": {
             "formula": "Σ MarketCap / Σ Equity (Equity = Equity Capital + Reserves)",
-            "included": 49,
+            "included": 50,
             "excluded": 0
           },
           "roe": {
             "formula": "Σ NetProfit(TTM) / Σ Equity",
-            "included": 49,
+            "included": 50,
             "excluded": 0
           },
           "roce": {
             "formula": "Σ EBIT / Σ (Equity + Borrowings); EBIT = OperatingProfit(TTM) − Depreciation(TTM)",
-            "included": 49,
+            "included": 50,
             "excluded": 0
           }
         },
-        "companies_in_pe": 49
+        "companies_in_pe": 50
       },
       "constituents": [
         {
@@ -11107,10 +11100,10 @@
           "nse_symbol": "VOLTAMP",
           "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=VOLTAMP",
           "screener_url": "https://www.screener.in/company/VOLTAMP/",
-          "cmp": 9753.0,
-          "market_cap": 9867.0,
-          "pe": 30.5,
-          "pb": 5.29,
+          "cmp": 9651.0,
+          "market_cap": 9764.0,
+          "pe": 30.2,
+          "pb": 5.23,
           "roe": 17.4,
           "roce": 23.5,
           "roa": 14.58,
@@ -11121,12 +11114,10 @@
           "revenue_growth_yoy": 11.38,
           "eps_ttm_growth": -6.15,
           "book_value": 1845.0,
-          "dividend_yield": 1.03,
+          "dividend_yield": 1.04,
           "net_profit_ttm": 323.0,
           "equity": 1867.0,
-          "rank": 47,
-          "stale": true,
-          "stale_since": "2026-11-30"
+          "rank": 47
         },
         {
           "name": "Inox Wind Ltd",
@@ -11208,41 +11199,39 @@
       "reference_index": "NIFTY CONSTRUCTION",
       "is_financial": false,
       "constituent_count": 23,
-      "included_count": 22,
-      "stale_count": 1,
-      "stale_symbols": [
-        "ENGINERSIN"
-      ],
+      "included_count": 23,
+      "stale_count": 0,
+      "stale_symbols": [],
       "fundamental_period": "Mar 2026 (annual) + TTM P&L",
       "metrics": {
-        "pe": 23.26,
-        "pb": 3.44,
-        "roe": 14.79,
-        "roce": 11.6,
+        "pe": 23.16,
+        "pb": 3.46,
+        "roe": 14.96,
+        "roce": 11.68,
         "methodology": {
           "pe": {
             "formula": "Σ MarketCap / Σ NetProfit(TTM>0)",
-            "included": 22,
+            "included": 23,
             "excluded": 0,
             "exclusions": {}
           },
           "pb": {
             "formula": "Σ MarketCap / Σ Equity (Equity = Equity Capital + Reserves)",
-            "included": 22,
+            "included": 23,
             "excluded": 0
           },
           "roe": {
             "formula": "Σ NetProfit(TTM) / Σ Equity",
-            "included": 22,
+            "included": 23,
             "excluded": 0
           },
           "roce": {
             "formula": "Σ EBIT / Σ (Equity + Borrowings); EBIT = OperatingProfit(TTM) − Depreciation(TTM)",
-            "included": 22,
+            "included": 23,
             "excluded": 0
           }
         },
-        "companies_in_pe": 22
+        "companies_in_pe": 23
       },
       "constituents": [
         {
@@ -11394,10 +11383,10 @@
           "nse_symbol": "ENGINERSIN",
           "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=ENGINERSIN",
           "screener_url": "https://www.screener.in/company/ENGINERSIN/",
-          "cmp": 300.0,
-          "market_cap": 16870.0,
-          "pe": 18.8,
-          "pb": 5.05,
+          "cmp": 308.0,
+          "market_cap": 17339.0,
+          "pe": 19.3,
+          "pb": 5.19,
           "roe": 23.4,
           "roce": 30.4,
           "roa": 13.5,
@@ -11408,12 +11397,10 @@
           "revenue_growth_yoy": 27.2,
           "eps_ttm_growth": 19.19,
           "book_value": 59.4,
-          "dividend_yield": 1.67,
+          "dividend_yield": 1.62,
           "net_profit_ttm": 897.0,
           "equity": 3341.0,
-          "rank": 7,
-          "stale": true,
-          "stale_since": "2026-11-30"
+          "rank": 7
         },
         {
           "name": "Techno Electric & Engineering Company Ltd",
@@ -11807,45 +11794,42 @@
       "reference_index": "NIFTY COMMERCIAL & TRANSPORT SERVICES",
       "is_financial": false,
       "constituent_count": 26,
-      "included_count": 23,
-      "stale_count": 3,
-      "stale_symbols": [
-        "BLACKBUCK",
-        "HEMIPROP",
-        "MMTC"
-      ],
+      "included_count": 26,
+      "stale_count": 0,
+      "stale_symbols": [],
       "fundamental_period": "Mar 2026 (annual) + TTM P&L",
       "metrics": {
-        "pe": 28.89,
-        "pb": 4.54,
-        "roe": 11.67,
-        "roce": 8.92,
+        "pe": 29.0,
+        "pb": 4.55,
+        "roe": 11.66,
+        "roce": 8.82,
         "methodology": {
           "pe": {
             "formula": "Σ MarketCap / Σ NetProfit(TTM>0)",
-            "included": 22,
-            "excluded": 1,
+            "included": 24,
+            "excluded": 2,
             "exclusions": {
+              "HEMIPROP": "net profit <=0 or unavailable",
               "INDIGO": "net profit <=0 or unavailable"
             }
           },
           "pb": {
             "formula": "Σ MarketCap / Σ Equity (Equity = Equity Capital + Reserves)",
-            "included": 22,
+            "included": 25,
             "excluded": 1
           },
           "roe": {
             "formula": "Σ NetProfit(TTM) / Σ Equity",
-            "included": 22,
+            "included": 25,
             "excluded": 1
           },
           "roce": {
             "formula": "Σ EBIT / Σ (Equity + Borrowings); EBIT = OperatingProfit(TTM) − Depreciation(TTM)",
-            "included": 23,
+            "included": 26,
             "excluded": 0
           }
         },
-        "companies_in_pe": 22
+        "companies_in_pe": 24
       },
       "constituents": [
         {
@@ -12189,10 +12173,10 @@
           "nse_symbol": "BLACKBUCK",
           "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=BLACKBUCK",
           "screener_url": "https://www.screener.in/company/BLACKBUCK/",
-          "cmp": 513.0,
-          "market_cap": 9349.0,
-          "pe": 50.8,
-          "pb": 6.17,
+          "cmp": 516.0,
+          "market_cap": 9413.0,
+          "pe": 51.2,
+          "pb": 6.21,
           "roe": 12.2,
           "roce": 12.8,
           "roa": 9.8,
@@ -12206,9 +12190,7 @@
           "dividend_yield": 0.0,
           "net_profit_ttm": 181.0,
           "equity": 1515.0,
-          "rank": 15,
-          "stale": true,
-          "stale_since": "2026-11-30"
+          "rank": 15
         },
         {
           "name": "Gujarat Pipavav Port Ltd",
@@ -12235,6 +12217,30 @@
           "rank": 16
         },
         {
+          "name": "MMTC Ltd",
+          "nse_symbol": "MMTC",
+          "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=MMTC",
+          "screener_url": "https://www.screener.in/company/MMTC/",
+          "cmp": 52.4,
+          "market_cap": 7863.0,
+          "pe": 37.3,
+          "pb": 3.47,
+          "roe": 5.25,
+          "roce": 8.67,
+          "roa": 10.2,
+          "opm": -5866.67,
+          "npm": 10066.67,
+          "debt_to_equity": 0.0,
+          "interest_coverage": -181.0,
+          "revenue_growth_yoy": 100.0,
+          "eps_ttm_growth": 344.83,
+          "book_value": 15.1,
+          "dividend_yield": 0.0,
+          "net_profit_ttm": 302.0,
+          "equity": 2265.0,
+          "rank": 17
+        },
+        {
           "name": "NESCO Ltd",
           "nse_symbol": "NESCO",
           "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=NESCO",
@@ -12256,33 +12262,7 @@
           "dividend_yield": 0.64,
           "net_profit_ttm": 403.0,
           "equity": 3152.0,
-          "rank": 17
-        },
-        {
-          "name": "MMTC Ltd",
-          "nse_symbol": "MMTC",
-          "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=MMTC",
-          "screener_url": "https://www.screener.in/company/MMTC/",
-          "cmp": 51.1,
-          "market_cap": 7660.0,
-          "pe": 36.3,
-          "pb": 3.38,
-          "roe": 5.25,
-          "roce": 8.67,
-          "roa": 10.2,
-          "opm": -5866.67,
-          "npm": 10066.67,
-          "debt_to_equity": 0.0,
-          "interest_coverage": -181.0,
-          "revenue_growth_yoy": 100.0,
-          "eps_ttm_growth": 344.83,
-          "book_value": 15.1,
-          "dividend_yield": 0.0,
-          "net_profit_ttm": 302.0,
-          "equity": 2265.0,
-          "rank": 18,
-          "stale": true,
-          "stale_since": "2026-11-30"
+          "rank": 18
         },
         {
           "name": "Smartworks Coworking Spaces Ltd",
@@ -12433,10 +12413,10 @@
           "nse_symbol": "HEMIPROP",
           "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=HEMIPROP",
           "screener_url": "https://www.screener.in/company/HEMIPROP/",
-          "cmp": 107.0,
-          "market_cap": 3056.0,
+          "cmp": 113.0,
+          "market_cap": 3211.0,
           "pe": null,
-          "pb": 7.13,
+          "pb": 7.53,
           "roe": -2.7,
           "roce": -1.14,
           "roa": -1.01,
@@ -12450,9 +12430,7 @@
           "dividend_yield": 0.0,
           "net_profit_ttm": -12.0,
           "equity": 427.0,
-          "rank": 25,
-          "stale": true,
-          "stale_since": "2026-11-30"
+          "rank": 25
         },
         {
           "name": "AWFIS Space Solutions Ltd",
