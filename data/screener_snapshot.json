@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:20:28.486140+00:00",
+  "generated_at": "2027-01-01T18:00:55.991879+00:00",
   "market_snapshot_date": "2027-01-01",
   "source": "Screener.in (public company pages)",
   "source_note": "Screener.in public data — not official exchange data, not guaranteed real-time.",
@@ -3068,7 +3068,7 @@
           "revenue_growth_yoy": 21.4,
           "eps_ttm_growth": 13.19,
           "book_value": 483.0,
-          "dividend_yield": 0.73,
+          "dividend_yield": 0.74,
           "net_profit_ttm": 2099.0,
           "equity": 18373.0,
           "rank": 3
@@ -3948,7 +3948,7 @@
           "revenue_growth_yoy": 21.4,
           "eps_ttm_growth": 13.19,
           "book_value": 483.0,
-          "dividend_yield": 0.73,
+          "dividend_yield": 0.74,
           "net_profit_ttm": 2099.0,
           "equity": 18373.0,
           "rank": 3
